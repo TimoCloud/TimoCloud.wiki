@@ -10,3 +10,4 @@ Here is an overview of the pages:
 7. [Core Plugins](./7.-Core-Plugins)
 8. [FAQ](./8.-FAQ)
 9. [Firewall](./9.-Firewall)
+10. [Contributing](https://github.com/TimoCloud/TimoCloud/blob/master/CONTRIBUTING.md)
